@@ -4,7 +4,7 @@ title: Chisaku プライバシーポリシー / Privacy Policy
 
 # プライバシーポリシー
 
-最終更新日: 2026年12月2日
+最終更新日: 2026年12月3日
 
 Chisaku（以下「本アプリ」）は、Daisuke Ito（以下「開発者」）が提供する、画像・動画を圧縮するアプリです。本ポリシーは、本アプリにおける情報の取り扱いを説明します。
 
@@ -45,7 +45,7 @@ Chisaku（以下「本アプリ」）は、Daisuke Ito（以下「開発者」�
 
 # Privacy Policy
 
-Last updated: December 2, 2026
+Last updated: December 3, 2026
 
 Chisaku (the "App") is an image and video compression app provided by Daisuke Ito (the "Developer"). This policy explains how information is handled in the App.
 
@@ -81,3 +81,15 @@ This policy may be revised as needed. Material changes will be announced on this
 For questions about this policy, please open an issue:
 
 - GitHub Issues: https://github.com/ra-mentukemen/ra-mentukemen.github.io/issues
+
+## 8. 免責事項および責任の制限
+
+本アプリは現状有姿で提供され、開発者は、適用法令上許される範囲で、本アプリが常に中断なく動作すること、エラーがないこと、また圧縮後の画質・ファイルサイズ・メタデータが利用者の期待や特定の目的に適合することを保証しません。圧縮結果や保存先を利用者自身で確認し、必要な元ファイルのバックアップを保持してください。上書き保存を選ぶと、既存ファイルが置き換えられる場合があります。
+
+本アプリ外のサービスや保存先で発生するデータの取り扱いについては、それぞれの提供者が責任を負います。開発者に故意または重大な過失がある場合、および適用法令上制限できない責任を除き、本アプリの利用に関連して生じた間接損害、特別損害、付随的損害、逸失利益、データの消失・破損について、開発者は責任を負いません。本条は、適用法令により排除または制限できない利用者の権利を制限するものではありません。
+
+## 8. Disclaimer and Limitation of Liability
+
+The App is provided "as is." To the extent permitted by applicable law, the Developer does not warrant that the App will operate without interruption or errors, or that compression quality, file size, or metadata in the output will meet your expectations or serve a particular purpose. Review the output and destination yourself, and keep backups of any originals you need. Choosing overwrite may replace an existing file.
+
+Providers of services or storage locations outside the App are responsible for their own handling of your files. Except for liability resulting from the Developer's wilful misconduct or gross negligence, and to the extent liability may be limited under applicable law, the Developer is not liable for indirect, special, incidental, or consequential damages, loss of profits, or loss or corruption of data arising from use of the App. Nothing in this section limits rights that cannot be excluded or restricted under applicable law.

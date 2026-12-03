@@ -4,7 +4,7 @@ title: Mienider プライバシーポリシー / Privacy Policy
 
 # プライバシーポリシー
 
-最終更新日: 2026年12月2日
+最終更新日: 2026年12月3日
 
 Mienider（以下「本アプリ」）は、Daisuke Ito（以下「開発者」）が提供する、写真・ファイル・フォルダを端末内の暗号化保管庫に保存するアプリです。本ポリシーは、本アプリにおける情報の取り扱いを説明します。
 
@@ -46,7 +46,7 @@ Mienider（以下「本アプリ」）は、Daisuke Ito（以下「開発者」�
 
 # Privacy Policy
 
-Last updated: December 2, 2026
+Last updated: December 3, 2026
 
 Mienider (the "App") is an app provided by Daisuke Ito that stores photos, files, and folders in an encrypted vault on your device. This policy explains how information is handled in the App.
 
@@ -83,3 +83,15 @@ This policy may be revised as needed. Material changes will be announced on this
 For questions about this policy, please open an issue:
 
 - GitHub Issues: https://github.com/ra-mentukemen/ra-mentukemen.github.io/issues
+
+## 8. 免責事項および責任の制限
+
+本アプリおよび暗号化機能は現状有姿で提供され、開発者は、適用法令上許される範囲で、本アプリが常に中断なく動作すること、エラーがないこと、またあらゆる状況でデータの消失・漏えいを防止できることを保証しません。暗号化は情報保護を支援するものであり、絶対的な安全性を保証するものではありません。端末の故障・紛失、本アプリの削除、OSや認証設定の変更、データ破損などに備え、暗号化バックアップを別の安全な場所に保管し、パスフレーズを忘れないよう管理してください。暗号化せずに書き出したファイルは、入手した人が閲覧できます。
+
+開発者に故意または重大な過失がある場合、および適用法令上制限できない責任を除き、本アプリの利用に関連して生じた間接損害、特別損害、付随的損害、逸失利益、データの消失・破損について、開発者は責任を負いません。本条は、適用法令により排除または制限できない利用者の権利を制限するものではありません。
+
+## 8. Disclaimer and Limitation of Liability
+
+The App and its encryption features are provided "as is." To the extent permitted by applicable law, the Developer does not warrant that the App will operate without interruption or errors, or that it can prevent data loss or disclosure in every circumstance. Encryption helps protect information but does not guarantee absolute security. Keep encrypted backups in a separate, secure location and safeguard your passphrase against device failure or loss, App deletion, changes to the operating system or authentication settings, and data corruption. Files exported without encryption can be viewed by anyone who obtains them.
+
+Except for liability resulting from the Developer's wilful misconduct or gross negligence, and to the extent liability may be limited under applicable law, the Developer is not liable for indirect, special, incidental, or consequential damages, loss of profits, or loss or corruption of data arising from use of the App. Nothing in this section limits rights that cannot be excluded or restricted under applicable law.
